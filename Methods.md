@@ -7,4 +7,4 @@ kuli
 .append(k, &b)
 .append(k, &c);
 ```
-_full implementation in `tests/write.c`_
+> _full implementation in `tests/write.c`_
