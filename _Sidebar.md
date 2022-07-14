@@ -1,0 +1,7 @@
+* [Home](./Home)
+* [Methods](./Methods)
+  * [`next(kuli_t k)`](./next)
+  * [`prev(kuli_t k)`](./prev)
+  * [`this(kuli_t k, kuli_entry_t *dst, uint32_t n)`](./this)
+  * [`append(kuli_t k, kuli_entry_t *src)`](./append)
+  * [`first(kuli_t k)`](./first)
