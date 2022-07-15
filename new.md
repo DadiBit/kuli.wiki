@@ -1,6 +1,6 @@
 ### Description
 
-This method, as opposed to the other ones, doesn't make use of a `kuli_t` interface, because it's the function that creates the interface(s).
+This method, as opposed to the other ones, doesn't make use of a `kuli_t` interface, because it's the actual function used to create the interface(s).
 
 
 ### Declaration
@@ -18,4 +18,4 @@ kuli_t new(FILE *map, FILE *data);
 
 ### Returns
 
-The new `kuli_t` interface
+The new `kuli_t` interface.
