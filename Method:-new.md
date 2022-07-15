@@ -12,8 +12,8 @@ kuli_t new(FILE *map, FILE *data);
 
 ### Arguments
 
-* `FILE *map` the map file pointer
-* `FILE *data` the data file pointer
+* `FILE *map` The map file pointer
+* `FILE *data` The data file pointer
 
 
 ### Returns
