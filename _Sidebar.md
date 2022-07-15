@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [`kuli`](./Global-variable:-kuli)
+* [Global-variable: `kuli`](./Global-variable:-kuli)
 * [Types](./Types)
   * [`kuli_entry_t`](./Type:-kuli_entry_t)
   * [`kuli_static_t`](./Type:-kuli_static_t)
