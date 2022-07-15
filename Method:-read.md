@@ -6,7 +6,7 @@ Reads the current entry and **moves to the next one** (with `fread()`).
 ### Declaration
 
 ```
-kuli_t kuli_t this(kuli_t k, kuli_entry_t *dst, uint32_t n);
+kuli_t kuli_t read(kuli_t k, kuli_entry_t *dst, uint32_t n);
 ```
 
 
