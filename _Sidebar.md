@@ -1,5 +1,6 @@
 * [Home](./Home)
 * [Methods](./Methods)
+  * [`new(FILE *map, FILE *data)`](./new)
   * [`next(kuli_t k)`](./next)
   * [`prev(kuli_t k)`](./prev)
   * [`this(kuli_t k, kuli_entry_t *dst, uint32_t n)`](./this)
