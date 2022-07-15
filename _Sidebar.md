@@ -9,5 +9,5 @@
   * [`first(kuli_t)`](./Method:-first)
   * [`next(kuli_t)`](./Method:-next)
   * [`prev(kuli_t)`](./Method:-prev)
-  * [`this(kuli_t, kuli_entry_t *, uint32_t)`](./Method:-this)
+  * [`read(kuli_t, kuli_entry_t *, uint32_t)`](./Method:-read)
   * [`append(kuli_t, kuli_entry_t *)`](./Method:-append)
