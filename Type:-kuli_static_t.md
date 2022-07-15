@@ -1,6 +1,6 @@
 ### Description
 
-A type used internally for the [`kuli`](./kuli) global variable. All "methods" are initialized in the `src/kuli.c` file.
+A type used internally for the [`kuli`](./Global-variable:-kuli) global variable. All "methods" are initialized in the `src/kuli.c` file.
 All its properties are function pointers, in order to simulate the "methods" effect of OOP.
 
 ### Properties
